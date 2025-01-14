@@ -1,5 +1,5 @@
 # Update env to connect your database
-``php
+```php
 
 DB_CONNECTION=mysql
 DB_HOST=`dbhost`
